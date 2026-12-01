@@ -16,3 +16,4 @@
 .lt{animation-duration:.5s;animation-delay:calc(.1s + var(--i)*.03s)}
 .chip{animation-duration:.5s}
 .mailtxt{text-align:center;font-size:14px;letter-spacing:.02em;opacity:.75;user-select:all;margin:16px 0 0}
+.fmail{user-select:all}
