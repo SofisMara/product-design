@@ -27,3 +27,5 @@ sel(0);setTimeout(nxs,300);var tm;function rf(){clearTimeout(tm);tm=setTimeout(f
 ;(function(){var t=document.querySelector(".mix .tools2");if(!t)return;var b=t.querySelectorAll(".seg button"),s=t.querySelectorAll(".sp");s.forEach(function(x,i){if(!b[i])return;var h=document.createElement("h4");h.textContent=b[i].textContent;x.insertBefore(h,x.firstChild)})})();
 
 ;(function(){var go=function(){document.querySelectorAll("#casos img").forEach(function(i){i.loading="eager"})};("requestIdleCallback"in window)?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1800)})();
+
+;(function(){var e=["sofiamara09","gmail.com"].join(String.fromCharCode(64));document.querySelectorAll("[data-mailtxt]").forEach(function(n){n.textContent=e})})();

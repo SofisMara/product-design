@@ -9,3 +9,10 @@
 @media(max-width:900px){.xq-tl{scroll-padding-left:44px;scroll-padding-right:44px}}
 @media(max-width:900px){.xq-pg button{display:none}.xq-pg{justify-content:flex-start;padding-top:14px}.xq-pg span{font-size:13px;letter-spacing:.08em;color:var(--mute)}}
 .avail i{flex:0 0 auto}@media(max-width:480px){.avail{font-size:13px;padding:7px 14px;text-align:left;line-height:1.35;border-radius:18px}}
+/* hero aparece rápido */
+.hero h1 .it,.hero h1 .ph{animation-duration:.6s;animation-delay:0s}
+.hero h1 .g{animation-duration:.6s;animation-delay:.15s}
+.hs .w{animation-duration:.5s;animation-delay:calc(.2s + var(--i)*.015s)}
+.lt{animation-duration:.5s;animation-delay:calc(.1s + var(--i)*.03s)}
+.chip{animation-duration:.5s}
+.mailtxt{text-align:center;font-size:14px;letter-spacing:.02em;opacity:.75;user-select:all;margin:16px 0 0}
