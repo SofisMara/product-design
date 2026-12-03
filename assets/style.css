@@ -23,3 +23,15 @@
 .cbd{display:grid;grid-template-columns:1fr 260px;gap:clamp(20px,4vw,64px);align-items:center;padding:clamp(20px,3vw,40px) 0;border-top:1px solid rgba(127,127,127,.2)}.cbd h3{font-size:clamp(1.3rem,2.2vw,1.8rem);margin:8px 0 14px}.cbd p{margin:0 0 10px}.cbd figure{margin:0}.cbd img{width:100%;height:auto;display:block}
 .cbt{margin:24px 0 clamp(24px,4vw,56px);overflow-x:auto}.cbt table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.92rem;min-width:560px}.cbt th,.cbt td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(127,127,127,.22);vertical-align:top}.cbt th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;opacity:.65}.cbt td:first-child{white-space:nowrap;font-weight:700}.cbt td:last-child{color:var(--ac,#FF7A1A);white-space:nowrap}
 @media(max-width:700px){.cbd{grid-template-columns:1fr}.cbd figure{max-width:240px;margin:0 auto}}
+#v-clube-bingo .rv,#v-clube-bingo [data-rv]{opacity:1!important;transform:none!important;transition:none!important}
+#v-clube-bingo .cbf{border-radius:24px;border:1px solid rgba(255,255,255,.07);background:#0b0807;box-shadow:0 30px 80px -40px rgba(255,122,26,.35)}
+#v-clube-bingo .cbf figcaption{padding:14px 22px;font-size:13px;letter-spacing:.02em;color:var(--mute);border-top:1px solid rgba(255,255,255,.06);opacity:1}
+#v-clube-bingo .cbf img{aspect-ratio:attr(width) / attr(height)}
+#v-clube-bingo .cbd figure{filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
+#v-clube-bingo .cbd{border-top-color:rgba(255,255,255,.07)}
+#v-clube-bingo .cbd h3{font:400 clamp(24px,2.6vw,34px)/1.08 Anton,sans-serif;text-transform:uppercase}
+#v-clube-bingo .cbd p{color:var(--mute);font-size:17px}#v-clube-bingo .cbd p b{color:var(--ink)}
+#v-clube-bingo .cbt{border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:20px 22px;background:rgba(255,255,255,.025)}
+#v-clube-bingo .cbt tr:last-child td{border-bottom:0}
+#v-clube-bingo .cbq li{border-color:rgba(255,255,255,.08);background:rgba(255,255,255,.03)}
+#v-clube-bingo .cbn{border-left-color:var(--ac);background:rgba(255,122,26,.07)}
