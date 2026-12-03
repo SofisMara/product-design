@@ -93,3 +93,14 @@
 .lbx.on{visibility:visible;backdrop-filter:blur(6px);transition:opacity .25s}
 .nx,.fin{position:relative;z-index:10}
 .car figure img{width:100%!important;height:100%!important;max-width:100%;object-fit:cover!important;object-position:top center;background:none}
+#v-clube-bingo .sec:has(.cbg){grid-template-columns:minmax(0,1fr);gap:18px}
+#v-clube-bingo .cbg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+#v-clube-bingo .cbg .cbd{display:block;border:1px solid rgba(255,255,255,.08);border-radius:20px;background:rgba(255,255,255,.035);padding:22px 24px;margin:0;transition:transform .5s,border-color .5s}
+#v-clube-bingo .cbg .cbd:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--ac) 50%,transparent)}
+#v-clube-bingo .cbg .cbd .lab{font-size:11px}
+#v-clube-bingo .cbg .cbd h3{font:400 22px/1.12 Anton,sans-serif;text-transform:uppercase;margin:8px 0 14px;color:var(--ink)}
+#v-clube-bingo .cbg .cbd p{font-size:15px;line-height:1.55;margin:0 0 10px;color:var(--mute)}
+#v-clube-bingo .cbg .cbd p b{display:block;color:var(--ink);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+@media(max-width:800px){#v-clube-bingo .cbg{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){.tabbar{padding-top:8px;margin-top:-8px}}
+@media(max-width:700px){#v-clube-bingo .cbt{overflow:visible;padding:16px}#v-clube-bingo .cbt table{min-width:0}#v-clube-bingo .cbt thead{display:none}#v-clube-bingo .cbt tr{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}#v-clube-bingo .cbt td{border:0;padding:0}#v-clube-bingo .cbt td:nth-child(2){grid-column:1/-1}#v-clube-bingo .cbt td:last-child{grid-column:1/-1;white-space:normal}#v-clube-bingo .cbt tr:last-child{border:0}}
