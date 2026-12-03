@@ -107,3 +107,4 @@
 @media(max-width:600px){.proc>summary{padding:18px 18px;gap:14px;align-items:center}.proc>summary b{font-size:18px}.proc>summary small{display:none}.proc>summary span::after{content:"Toque para ver todas as etapas do processo";color:#b79aa4;font-size:13.5px;line-height:1.4}.proc[open]>summary span::after{content:"Toque para fechar"}.proc>summary i{flex-basis:34px;height:34px}.proc-in{padding:0 14px 6px}}
 @media(max-width:600px){.car .mais,.car figure{flex:0 0 86%!important;height:auto!important;aspect-ratio:4/3!important}
 #v-clube-bingo .cbq{grid-template-columns:minmax(0,1fr)!important;gap:8px}#v-clube-bingo .cbq li{display:grid;grid-template-columns:30px 1fr;column-gap:10px;padding:14px 16px}#v-clube-bingo .cbq li:before{grid-row:span 2;margin:2px 0 0}#v-clube-bingo .cbq b{margin-bottom:2px}}
+@media (max-width:420px){.tabbar{gap:3px}.tabbar .tb{flex:1 1 auto;min-width:0;padding:0 6px}.tabbar .tb em{font-size:10.5px;letter-spacing:.02em;white-space:nowrap}}
