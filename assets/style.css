@@ -26,7 +26,6 @@
 #v-clube-bingo .rv,#v-clube-bingo [data-rv]{opacity:1!important;transform:none!important;transition:none!important}
 #v-clube-bingo .cbf{border-radius:24px;border:1px solid rgba(255,255,255,.07);background:#0b0807;box-shadow:0 30px 80px -40px rgba(255,122,26,.35)}
 #v-clube-bingo .cbf figcaption{padding:14px 22px;font-size:13px;letter-spacing:.02em;color:var(--mute);border-top:1px solid rgba(255,255,255,.06);opacity:1}
-#v-clube-bingo .cbf img{aspect-ratio:attr(width) / attr(height)}
 #v-clube-bingo .cbd figure{filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 #v-clube-bingo .cbd{border-top-color:rgba(255,255,255,.07)}
 #v-clube-bingo .cbd h3{font:400 clamp(24px,2.6vw,34px)/1.08 Anton,sans-serif;text-transform:uppercase}
