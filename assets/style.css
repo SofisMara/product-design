@@ -63,3 +63,10 @@
 #v-clube-bingo .cbf,#v-clube-bingo .cbd figure{-webkit-mask-image:none;mask-image:none}
 #v-clube-bingo .cbf{border:1px solid rgba(255,255,255,.06)!important}
 #v-clube-bingo .cbf.el{border:0!important}
+#v-clube-bingo .cbd{display:block;grid-template-columns:none;padding:18px 0;border-top:1px solid rgba(255,255,255,.07)}
+#v-clube-bingo .cbd:first-of-type{margin-top:14px}
+#v-clube-bingo .cbd h3{font-size:clamp(20px,2vw,26px);margin:6px 0 10px}
+#v-clube-bingo .car figure,#v-clube-bingo .car figure img{background:#0b0b0c}
+#v-clube-bingo .car figure{height:min(52vw,460px);display:flex;align-items:center;justify-content:center}
+#v-clube-bingo .car figure img{width:100%;height:100%;object-fit:contain}
+#v-clube-bingo .car figure img{object-position:center}
