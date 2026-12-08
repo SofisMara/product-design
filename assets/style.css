@@ -122,3 +122,4 @@
 .tabbar{align-items:flex-end}
 .tb:not(.on):hover{transform:none;box-shadow:inset 0 3px 0 0 color-mix(in srgb,var(--ac) 70%,transparent)}
 .tb{transition:background .3s,color .3s,box-shadow .3s,opacity .3s}
+.rsm-g i::after{content:none}.rsm-g i::before{content:"0"counter(sm);font:italic 400 15px "Instrument Serif",serif;color:var(--ac);opacity:.85;margin-right:8px;text-transform:none;letter-spacing:0}
