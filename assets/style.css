@@ -151,3 +151,10 @@
 #v-serasa-premium .sec:has(.bl),#v-serasa-premium .sec:has(.pills){grid-template-columns:minmax(0,1fr);gap:18px}
 #v-serasa-premium .cbn{margin-top:12px}
 #v-serasa-premium .sec .pills li{padding:14px 16px;font-size:18px}
+.rsm-role b{font:500 clamp(16px,1.5vw,18px)/1.5 "DM Sans",sans-serif;font-style:normal;color:var(--ink);max-width:880px}
+
+.rsm-g p{font-size:15px;line-height:1.55}
+.srr-g p{font-size:15px}
+.proc-in .rv,.proc-in [data-rv]{transform:translateY(10px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)!important;transition-delay:0s!important}
+.proc-in .rv.in{transform:none}
+.js .proc-in .pills li{transition-duration:.4s;transition-delay:calc(var(--i,0)*.03s)}
