@@ -237,3 +237,4 @@
 .srr-g b{color:var(--ink)}.srr-g p,.srr small{color:var(--mute)}
 .srr-g>div.hi{background:#E63888;border-color:transparent}.srr-g>div.hi b,.srr-g>div.hi p{color:#fff}
 .view-main{padding-bottom:80px}.cpg{bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+#v-clube-bingo .car figure img{object-fit:contain!important;object-position:center!important;background:#080809}
