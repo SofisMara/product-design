@@ -78,3 +78,4 @@ ul.topics li:first-child{grid-column:1/-1}
 .mix-tabs{gap:2px}.mix-tabs button{padding:7px 10px!important;font-size:12.5px}
 }
 @media(max-width:600px){#sobre .topics{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
+@media(max-width:760px){.bc-body{min-height:0!important}.bc-p{display:none}.bc-p.on{display:grid}.bc-tabs{overflow-x:auto;scrollbar-width:none}.bc-tabs::-webkit-scrollbar{display:none}.bc-bar{bottom:-10px}.bc-cta{margin-top:6px}#metodo .bc-h{margin-bottom:18px}}
