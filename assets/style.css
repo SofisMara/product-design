@@ -132,3 +132,13 @@
 .xq-pg button{display:grid;place-items:center;line-height:0}
 .xq-nx,.xq-pv{display:grid;place-items:center;line-height:0;padding:0}
 .lbx .c{border:0!important;background:none!important;width:auto!important;height:auto!important;padding:0!important;border-radius:0!important;box-shadow:none!important}
+.srr{margin:clamp(20px,3vw,36px) 0 clamp(28px,4vw,48px)}
+.srr-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 12px}
+.srr-g>div{border:1px solid rgba(255,255,255,.08);border-radius:20px;background:rgba(255,255,255,.035);padding:22px 24px}
+.srr-g>div.hi{background:var(--ac);border-color:transparent}.srr-g>div.hi p,.srr-g>div.hi b{color:#fff}
+.srr-g b{display:block;font:400 clamp(34px,3.6vw,48px)/1 Anton,sans-serif;color:var(--ink);margin-bottom:10px}
+.srr-g p{margin:0;font-size:15px;line-height:1.5;color:var(--mute)}
+.srr small{display:block;color:var(--mute);font-size:13px;line-height:1.5;opacity:.8}
+@media(max-width:800px){.srr-g{grid-template-columns:minmax(0,1fr)}}
+#v-serasa-premium .car figure img{object-position:15% center}
+@media (max-width:520px){.tabbar{overflow-x:auto;scrollbar-width:none;justify-content:flex-start}.tabbar::-webkit-scrollbar{display:none}.tabbar .tb{flex:0 0 auto}}
