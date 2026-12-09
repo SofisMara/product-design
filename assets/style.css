@@ -47,14 +47,3 @@
 .ed-bd ol{gap:18px;padding-top:4px}.ed-bd li{padding-bottom:18px}
 .ed-bd li span{display:block;margin-top:2px}
 .ed-bd li span::first-letter{text-transform:uppercase}
-.mix>.mix-p{display:block!important}
-.mx-h{font:400 clamp(26px,3vw,36px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:0 0 8px;color:var(--ink)}
-.mx-xp .mix-lead{margin:0 0 22px}
-.mx-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);margin-top:clamp(48px,6vw,80px);padding-top:clamp(32px,4vw,48px);border-top:1px solid var(--line)}
-.mx-2 .mx-h{font-size:clamp(22px,2.4vw,28px);margin-bottom:18px}
-.tools2.all{display:grid;gap:18px}
-.tools2.all .sp{display:block!important}
-.tools2.all .sp-h{display:block;font:600 11px "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
-.tools2.all .pills{display:flex!important;flex-wrap:wrap;gap:6px;margin:0}
-.tools2.all .pills li{opacity:1!important;transform:none!important;font-size:13.5px;padding:6px 12px}
-@media(max-width:800px){.mx-2{grid-template-columns:minmax(0,1fr)}}
