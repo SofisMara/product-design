@@ -191,3 +191,12 @@
 @media(max-width:560px){.cpg button{padding:8px 10px;font-size:10px;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){.bc-p.on{animation:none}}
 .bc-t{white-space:nowrap}@media(max-width:420px){.bc-tabs{gap:0;padding:12px 10px 0}.bc-t{font-size:10.5px;padding:8px 9px;letter-spacing:.04em}}
+.op{margin-top:clamp(40px,5vw,64px)}.op .lab{display:block;margin-bottom:14px}
+.op-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.op-c{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.03);transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,background .5s}
+.op-c:hover{transform:translateY(-4px);border-color:rgba(242,184,198,.45);background:rgba(242,184,198,.06)}
+.op-c img{width:150px;height:112px;object-fit:cover;border-radius:12px;display:block}
+.op-c small{display:block;font:600 11px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.op-c b{display:block;font:400 24px/1.05 Anton,sans-serif;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.op-c em{font-style:normal;font-size:14.5px;line-height:1.45;color:var(--mute);display:flex;gap:6px;align-items:center}
+@media(max-width:760px){.op-g{grid-template-columns:minmax(0,1fr)}.op-c{grid-template-columns:96px 1fr}.op-c img{width:96px;height:72px}}
