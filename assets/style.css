@@ -142,3 +142,12 @@
 @media(max-width:800px){.srr-g{grid-template-columns:minmax(0,1fr)}}
 #v-serasa-premium .car figure img{object-position:15% center}
 @media (max-width:520px){.tabbar{overflow-x:auto;scrollbar-width:none;justify-content:flex-start}.tabbar::-webkit-scrollbar{display:none}.tabbar .tb{flex:0 0 auto}}
+
+.view .sec .bl[class*=" n"],.view .sec .pills[class*=" n"]{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:12px}
+.view .sec .n1{--n:1}.view .sec .n2{--n:2}.view .sec .n3{--n:3}.view .sec .n4,.view .sec .n8{--n:4}.view .sec .n5{--n:5}.view .sec .n6{--n:3}
+@media(max-width:1100px){.view .sec .n4,.view .sec .n8,.view .sec .n6{--n:2}.view .sec .n5{--n:3}}
+@media(max-width:700px){.view .sec .bl[class*=" n"],.view .sec .pills[class*=" n"]{--n:1!important}}
+#v-serasa-premium .sec{padding-top:clamp(36px,4.5vw,60px)}
+#v-serasa-premium .sec:has(.bl),#v-serasa-premium .sec:has(.pills){grid-template-columns:minmax(0,1fr);gap:18px}
+#v-serasa-premium .cbn{margin-top:12px}
+#v-serasa-premium .sec .pills li{padding:14px 16px;font-size:18px}
