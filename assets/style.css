@@ -24,3 +24,16 @@
 @keyframes edin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(max-width:700px){.ed-bd{grid-template-columns:minmax(0,1fr)}.ed-yr button{flex:0 0 132px}}
 @media(prefers-reduced-motion:reduce){.ed-in{animation:none}}
+.ed-yr button{padding:12px 14px 12px}
+.ed-yr .y{font-size:clamp(26px,3vw,36px)}
+.ed-yr b{font-size:13px;margin-top:4px}
+.ed-bd{padding-top:clamp(18px,3vw,30px);gap:clamp(18px,3vw,40px)}
+.ed-bd h4{font-size:clamp(32px,4.2vw,52px)}
+.ed-bd .r{font-size:clamp(18px,1.8vw,22px);margin:8px 0 4px}
+.ed-bd .s{margin-top:12px;font-size:15px}
+.ed-bd ol{gap:12px}.ed-bd li{padding-bottom:12px;grid-template-columns:36px 1fr}.ed-bd li::before{font-size:26px}
+.ed-bd li b{font-size:15px}.ed-bd li span{font-size:14px}
+.ed-cs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ed-cs a{display:inline-flex;align-items:center;gap:8px;border:1px solid color-mix(in srgb,var(--g,#e63888) 55%,transparent);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--ink);transition:background .3s,transform .3s}
+.ed-cs a small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--g,#e63888);font-weight:600}
+.ed-cs a:hover{background:color-mix(in srgb,var(--g,#e63888) 18%,transparent);transform:translateY(-2px)}
