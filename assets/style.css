@@ -238,3 +238,5 @@
 .srr-g>div.hi{background:#E63888;border-color:transparent}.srr-g>div.hi b,.srr-g>div.hi p{color:#fff}
 .view-main{padding-bottom:80px}.cpg{bottom:14px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 #v-clube-bingo .car figure img{object-fit:contain!important;object-position:center!important;background:#080809}
+@media(min-width:601px) and (max-width:900px){.car .mais,.car figure{flex:0 0 calc((100% - 14px)/1.6)!important;height:auto!important;aspect-ratio:4/3!important}}
+.car .trk{overflow-x:auto!important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:none}.car .trk::-webkit-scrollbar{display:none}.car .trk>*{scroll-snap-align:start}
