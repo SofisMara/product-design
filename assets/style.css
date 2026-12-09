@@ -70,3 +70,11 @@
 .ed-ar.l{left:-4px}.ed-ar.r{right:-4px}
 .ed-yw.can-l .ed-ar.l,.ed-yw.can-r .ed-ar.r{display:grid}
 @media(max-width:900px){.ed-yr{-webkit-mask-image:none;mask-image:none}.ed-yr button:last-child{margin-right:24px}}
+@media(max-width:600px){
+.hero{min-height:auto!important;padding-top:120px!important;padding-bottom:56px!important}
+ul.topics{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+ul.topics li{padding:12px!important;font-size:13.5px}
+ul.topics li:first-child{grid-column:1/-1}
+.mix-tabs{gap:2px}.mix-tabs button{padding:7px 10px!important;font-size:12.5px}
+}
+@media(max-width:600px){#sobre .topics{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
