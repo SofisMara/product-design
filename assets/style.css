@@ -158,3 +158,36 @@
 .proc-in .rv,.proc-in [data-rv]{transform:translateY(10px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)!important;transition-delay:0s!important}
 .proc-in .rv.in{transform:none}
 .js .proc-in .pills li{transition-duration:.4s;transition-delay:calc(var(--i,0)*.03s)}
+.bc-s{padding:clamp(56px,8vw,110px) 0 0}.bc-h{max-width:760px;margin-bottom:28px}.bc-h .lab{display:block;margin-bottom:10px}
+.bc{border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));overflow:hidden;box-shadow:0 40px 100px -50px rgba(230,56,136,.45)}
+.bc-top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.bc-dots{display:flex;gap:6px}.bc-dots i{width:10px;height:10px;border-radius:50%;background:rgba(242,184,198,.25)}
+.bc-file{font:500 13px "DM Sans",sans-serif;color:var(--mute);flex:1}
+.bc-pause{border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:6px 14px;font:500 12px "DM Sans",sans-serif;cursor:pointer}
+.bc-tabs{position:relative;display:flex;gap:4px;padding:14px 20px 0}
+.bc-t{background:none;border:0;color:var(--mute);font:600 12px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;border-radius:99px;cursor:pointer;transition:color .3s,background .3s}
+.bc-t.on{color:var(--ink);background:rgba(242,184,198,.12)}
+.bc-bar{position:absolute;left:20px;right:20px;bottom:-12px;height:2px;background:rgba(242,184,198,.12);border-radius:2px;overflow:hidden}.bc-bar i{display:block;height:100%;width:0;background:#E63888}
+.bc-body{position:relative;padding:40px clamp(20px,4vw,48px) 28px;min-height:300px}
+.bc-p{display:none;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.bc-p.on{display:grid;animation:bcin .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes bcin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.bc-big{font:400 clamp(72px,11vw,150px)/.9 Anton,sans-serif;color:#E63888;grid-row:span 2}
+.bc-p>p{margin:0;font-size:clamp(16px,1.6vw,19px);line-height:1.55;color:var(--ink)}
+.bc-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bc-l li{border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.45;color:var(--mute)}.bc-l b{display:block;font:400 24px Anton,sans-serif;color:var(--ink);margin-bottom:4px}
+.bc-cta{display:inline-flex;align-items:center;gap:8px;margin:0 clamp(20px,4vw,48px) 28px;color:#E63888;font:600 12px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px}
+@media(max-width:760px){.bc-p{grid-template-columns:minmax(0,1fr)}.bc-big{grid-row:auto}.bc-l{grid-template-columns:minmax(0,1fr)}.bc-t{padding:8px 10px;font-size:11px;letter-spacing:.06em}.bc-body{min-height:0}}
+/* resultados em faixa clara */
+.srr{background:#F7E3EA;color:#2A0E18;border-radius:28px;padding:clamp(22px,3vw,36px)}
+.srr .lab{color:#B3155F}.srr-g>div{background:#fff;border-color:rgba(42,14,24,.08)}.srr-g b{color:#2A0E18}.srr-g p,.srr small{color:#5B3A46}
+.srr-g>div.hi{background:#E63888}.srr-g>div.hi b,.srr-g>div.hi p{color:#fff}
+/* progresso do case */
+.cpg{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:45;display:flex;gap:4px;padding:6px;border-radius:99px;background:rgba(27,9,16,.86);backdrop-filter:blur(12px);border:1px solid var(--line);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.cpg.on{transform:translate(-50%,0)}
+.cpg button{border:0;background:none;color:var(--mute);font:600 11px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;border-radius:99px;cursor:pointer;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.cpg button i{font:italic 400 14px "Instrument Serif",serif;letter-spacing:0;text-transform:none;color:var(--ac,#E63888)}
+.cpg button.on{background:var(--ac,#E63888);color:var(--on,#fff)}.cpg button.on i{color:inherit}
+@media(max-width:560px){.cpg button{padding:8px 10px;font-size:10px;letter-spacing:.06em}}
+@media(prefers-reduced-motion:reduce){.bc-p.on{animation:none}}
+.bc-t{white-space:nowrap}@media(max-width:420px){.bc-tabs{gap:0;padding:12px 10px 0}.bc-t{font-size:10.5px;padding:8px 9px;letter-spacing:.04em}}
