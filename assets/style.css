@@ -209,9 +209,9 @@
 @keyframes bclv{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
 .bc-p.on{animation:bcin .9s cubic-bezier(.2,.7,.2,1)}
 .bc-big{font-size:clamp(64px,9vw,128px)}
-.bc-tw .c{display:inline-block;width:2px;height:1em;background:#E63888;vertical-align:-2px;margin-left:2px;animation:bcc 1s steps(1) infinite}@keyframes bcc{50%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.bc-live i,.bc-tw .c{animation:none}}
-.bc-tw .c{height:.9em;vertical-align:baseline;display:inline-block;margin-bottom:-.1em}
+.bc-tw .bc-caret{display:inline-block;width:2px;height:1em;background:#E63888;vertical-align:-2px;margin-left:2px;animation:bcc 1s steps(1) infinite}@keyframes bcc{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.bc-live i,.bc-tw .bc-caret{animation:none}}
+.bc-tw .bc-caret{height:.9em;vertical-align:baseline;display:inline-block;margin-bottom:-.1em}
 .cur-d.big{width:24px;height:24px;margin:-12px 0 0 -12px;background:transparent;box-shadow:0 0 0 1px rgba(242,184,198,.55)}
 @media (hover:none),(pointer:coarse){.cur-d,.cur-r{display:none!important}html.cur,html.cur *{cursor:auto!important}}
 @media(max-width:760px){
