@@ -37,3 +37,13 @@
 .ed-cs a{display:inline-flex;align-items:center;gap:8px;border:1px solid color-mix(in srgb,var(--g,#e63888) 55%,transparent);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--ink);transition:background .3s,transform .3s}
 .ed-cs a small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--g,#e63888);font-weight:600}
 .ed-cs a:hover{background:color-mix(in srgb,var(--g,#e63888) 18%,transparent);transform:translateY(-2px)}
+.mix-p .mix-lead{margin-bottom:22px}
+.ed{margin-top:0}
+.ed-yr{margin-bottom:0}
+.ed-bd{padding-top:clamp(32px,4vw,48px);gap:clamp(28px,5vw,72px)}
+.ed-bd .cx{margin-bottom:4px}
+.ed-bd .s{margin-top:18px;max-width:46ch}
+.ed-cs{margin-top:22px}
+.ed-bd ol{gap:18px;padding-top:4px}.ed-bd li{padding-bottom:18px}
+.ed-bd li span{display:block;margin-top:2px}
+.ed-bd li span::first-letter{text-transform:uppercase}
