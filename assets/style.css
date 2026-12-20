@@ -656,3 +656,16 @@ details.proc .sec>div:first-child{gap:6px}details.proc .sec ul,details.proc .sec
 @media(min-width:861px) and (max-width:1120px){.z-v{width:86px;height:86px;top:-44px;right:-12px}.z-v b{font-size:24px}.z-v b.z-vt{font-size:18px}.z-v i{font-size:13px;width:58px;margin-top:2px}}
 @media(max-width:860px){.z-v{right:-4px;width:98px;height:98px}}
 @media(prefers-reduced-motion:reduce){.z-v,.z-v svg{transition:none}}
+
+/* cor de cada case */
+#casos[data-cor=marca] .z-serasa{--c:#B81E62!important;--b:#7D1141!important}#casos[data-cor=marca] .z-serasa,#casos[data-cor=marca] .z-serasa .z-tb,#casos[data-cor=marca] .z-serasa .z-in p{color:#FFF1F4}#casos[data-cor=marca] .z-serasa .z-v path{fill:#F7CE7B}#casos[data-cor=marca] .z-serasa .z-in em{background:#F7CE7B;color:#2A0B16}
+#casos[data-cor=marca] .z-clube{--c:#B0480C!important;--b:#772F06!important}#casos[data-cor=marca] .z-clube,#casos[data-cor=marca] .z-clube .z-tb,#casos[data-cor=marca] .z-clube .z-in p{color:#FFF1F4}#casos[data-cor=marca] .z-clube .z-v path{fill:#FFD3A6}#casos[data-cor=marca] .z-clube .z-in em{background:#FFD3A6;color:#2A0B16}
+#casos[data-cor=marca] .z-ajx{--c:#2F4BB3!important;--b:#1D3079!important}#casos[data-cor=marca] .z-ajx,#casos[data-cor=marca] .z-ajx .z-tb,#casos[data-cor=marca] .z-ajx .z-in p{color:#FFF1F4}#casos[data-cor=marca] .z-ajx .z-v path{fill:#C9D6FF}#casos[data-cor=marca] .z-ajx .z-in em{background:#C9D6FF;color:#2A0B16}
+#casos[data-cor=marca] .z-p{background:#32131F}#casos[data-cor=marca] .z-p.z-p:before{background:#A8446A;opacity:.85}
+
+/* nova aba: so o icone */
+.z-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.z-p.z-p.z-p em{display:grid;place-items:center;width:40px;height:40px;padding:0;margin:0;border:0;border-radius:50%;background:rgba(242,184,198,.13);color:#F2B8C6;justify-self:end;align-self:center}
+.z-p.z-p.z-p:hover em,.z-p.z-p.z-p:focus-visible em{background:#F2B8C6;color:#3A0F1E}
+.z-ar{transition:transform .3s}.z-p:hover .z-ar{transform:translate(1.2px,-1.2px)}
+@media(min-width:861px) and (max-width:1120px){.z-p.z-p.z-p{grid-template-columns:56px minmax(0,1fr) 36px;gap:10px;padding-right:10px}.z-p .z-im{grid-row:auto}.z-p .z-tx{align-self:center}.z-p.z-p.z-p em{width:36px;height:36px}.z-p.z-p b{font-size:17px}}
