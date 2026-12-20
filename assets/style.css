@@ -458,3 +458,4 @@ details.proc .sec>div:first-child{gap:6px}details.proc .sec ul,details.proc .sec
 #casos .sc .fr{width:100%!important;max-width:none!important}
 @media (min-width:1000px){#casos .sc.on{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}#casos .sc .fr{max-width:500px!important;justify-self:end!important}}
 @media (max-width:999px){#casos .sc .fr{margin-left:0!important;margin-right:0!important}}
+.cur-l{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:inherit;overflow:hidden;pointer-events:none}.cur-l::backdrop{display:none}html.cur-np dialog,html.cur-np dialog *{cursor:auto!important}
